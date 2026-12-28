@@ -11,6 +11,8 @@
 #include <dt-bindings/zmk/pointing.h> 
 #include <dt-bindings/zmk/outputs.h>
 
+#define ZMK_POINTING_DEFAULT_SCRL_VAL 100
+
 #define LSH(a)         &mdhp LSHIFT a
 #define LMAC(a, b, c)  &mdht LMETA a &mdht LALT b &mdht LCTRL c
 #define LCAM(a, b, c)  &mdht LCTRL a &mdht LALT b &mdht LMETA c
