@@ -89,7 +89,6 @@
     trackball_central_listener: trackball_central_listener {
         compatible = "zmk,input-listener";
         status = "disabled";
-        res-cpi = <608>;
         //input-processors = <&zip_xy_scaler 4 5>;
             //<&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>,
             //<&zip_xy_transform INPUT_TRANSFORM_XY_SWAP>, 
